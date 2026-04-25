@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 220 90% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 10% 3.9%;
+    --secondary-foreground: 0 0% 98%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 20 14% 4%;
+    --safe: 142 71% 45%;
+    --safe-foreground: 0 0% 100%;
+    --critical: 0 84% 60%;
+    --critical-foreground: 0 0% 100%;
+    --background: 0 0% 100%;
+    --foreground: 220 13% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 13% 13%;
+    --muted: 220 13% 91%;
+    --muted-foreground: 220 9% 46%;
+    --border: 220 13% 91%;
+  }
+
+  .dark {
+    --primary: 217 91% 60%;
+    --primary-foreground: 220 13% 13%;
+    --secondary: 240 10% 96%;
+    --secondary-foreground: 240 10% 3.9%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 20 14% 4%;
+    --safe: 142 71% 45%;
+    --safe-foreground: 0 0% 100%;
+    --critical: 0 84% 60%;
+    --critical-foreground: 0 0% 100%;
+    --background: 220 13% 13%;
+    --foreground: 0 0% 98%;
+    --card: 220 13% 19%;
+    --card-foreground: 0 0% 98%;
+    --muted: 220 12% 33%;
+    --muted-foreground: 220 9% 66%;
+    --border: 220 13% 23%;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
